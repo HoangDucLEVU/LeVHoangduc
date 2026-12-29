@@ -11,7 +11,7 @@
 
 - 📝 I regularly write articles on [update](update)
 
-- 📫 How to reach me **levhoangduc@gmail.com**
+- 📫 How to reach me **hduclevu@gmail.com**
 
 - 📄 Know about my experiences [update](update)
 
